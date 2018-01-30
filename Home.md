@@ -1,1 +1,2 @@
-Welcome to the generator-hapi-restful-version wiki!
+Welcome to the generator-hapi-restful-version wiki!!!
+
